@@ -1,0 +1,9 @@
+iplotx
+matplotlib
+networkx
+pandas
+jupyterlab
+scipy
+duckdb
+igraph
+leidenalg
