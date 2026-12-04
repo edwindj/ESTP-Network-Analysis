@@ -120,8 +120,8 @@ setkey(migr, from, to)
 stopifnot(nrow(migr) == nrow(pop)^2)
 
 
-fwrite(migr, "migration.csv")
-fwrite(pop, "migration_population.csv")
+fwrite(migr, "migration_2025.csv")
+fwrite(pop, "migration_population_2025.csv")
 
 
 
